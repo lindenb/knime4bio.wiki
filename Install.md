@@ -1,3 +1,5 @@
+This is the 'old' page 'how-to install' page, that was hosted on code.google.com before it closed.
+
 #summary
 
 how to install the knime4bio plugin ?
